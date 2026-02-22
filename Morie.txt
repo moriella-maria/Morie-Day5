@@ -1,0 +1,147 @@
+ping 10.m.1.2
+ping 10.m.1.4
+
+ITSM ITIL
+
+
+NOC/MSP provider: BM Global Services Inc
+Customer: BPI Banking Corp.
+customeruser:ayalanoc@ayala.bpi.com.ph
+
+
+ElasticSearch.V1
+user: root
+pw: C1sc0123
+
+ip addr
+
+
+CMD 
+ping 208.8.8.133
+
+◘
+http://208.8.8.133/otrs/index.pl
+root@localhost
+C1sc0123
+
+WHO:
+NOC L1/T1 (Incident Responder)
+NOC L2/T2 (Incident Responder)
+
+◘
+http://208.8.8.133/otrs/customer.pl
+user1
+C1sc0123
+
+chatgpt: 
+what are the top 4 NOC MSP Tiers or Levels in network BPO and give practical examples
+
+what are the top 5 NOC MSP Support tickers and briefly explain each
+
+what are the top 3 NOC/MSP Services offered by accenture, ibm, fujitsu in the philippines BPO Industry
+
+what are the top 3 NOC/MSP Services and related SLA or service level agreement offered by accenture, ibm, fujitsu in the philippines BPO Industry
+
+
+
+cmd
+cd\
+ping fe80:000a:000b:000c:0000:0000:0000:A123
+
+
+
+◘ ◘ IPv6
+
+◘1. 
+
+LONG VERSION:
+000a:000c:0000:0000:0000:0000:0000:0000 /64
+
+SHORT VERSION:
+a:c:: /64
+
+
+◘2. 
+
+LONG VERSION:
+0000:0000:0000:0000:0000:0000:0000:0000 /64
+
+SHORT VERSION:
+::
+
+◘ 3:
+
+
+sh spanning-tree vlan 1
+
+
+ping 10.m.1.69 -t
+
+Switch hates broadcast
+
+how to reboot switch port:
+
+conf t
+ int range fa 0/11-12
+ shut
+ no shut
+
+
+STED
+Switchport Trunk Encapsulation 
+
+SMT
+
+
+STAV
+
+STNV
+
+
+D3 Penetration Tester VMware
+
+yersinia -G
+
+show process cpu
+=======
+◘ Queue
+T3 NOC Snr Engr
+
+
+◘ Ticket
+Layer3  RootSwitch Ticket
+
+◘ Service
+NOC Switch Monitoring
+
+◘ SLA
+Mean Time To Config (MTTC)
+
+◘ Customer
+BDO Banking Corp
+
+◘ Customer User:
+kimchu 
+kc@bdo.com.ph
+pw: pass
+
+Send a ticket to Admin
+
+
+sh spanning-tree mst configuration
+
+
+
+
+
+
+BATTLE A: NETWORK ENGINEER/ADMIN IN 2026
+TARGET: Junior IT Network Admin
+START: Feb 22, 2026
+FINISH: Jun 22, 2026
+
+Step 1: golden resume
+Step 2: time frame : leverage : fate it till you get it
+
+
+Trunk - STED STV STAV STN
